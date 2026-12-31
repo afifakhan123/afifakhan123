@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey there! 👋 I'm Afifa
 
-<!--
-**afifakhan123/afifakhan123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI/ML Engineer | Python Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub! I'm passionate about technology, Artificial Intelligence, and building solutions to real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 **Currently learning**
+- Python
+- Statistics and Mathematics for Machine Learning
+- Machine Learning and Artificial Intelligence
+
+🔭 **Currently working on**
+- Strengthening my programming fundamentals
+- Building practical development projects
+- Exploring AI/ML applications
+
+🛠️ **Technologies**
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+🎯 **My goals**
+- Build impactful AI/ML projects
+- Contribute to open-source
+- Participate in technical competitions
+- Grow as an AI/ML engineer
+
+### Let's connect and build something amazing! 🚀
